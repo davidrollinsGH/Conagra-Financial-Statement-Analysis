@@ -1,156 +1,260 @@
+# Conagra Brands (NYSE: CAG) | Five-Year Financial Statement Analysis
+
+### Period Analyzed: FY2021–FY2025
+### Company: Conagra Brands, Inc.
+### Industry: Consumer Staples – Packaged Foods
+### Primary Tools: Microsoft Excel, Financial Modeling, Data Visualization
+
 ## Project Overview
 
-This project examines the financial performance and position of Conagra Brands, Inc. (NYSE: CAG) over a five-year period (21-25). The analysis evaluates historical financial statements to identify trends in revenue, profitability, operating expenses, liquidity, leverage, and overall financial performance.
+This project provides a comprehensive five-year financial statement analysis of Conagra Brands, Inc. (NYSE: CAG), evaluating the company's financial performance, capital structure, operational efficiency, cash flow generation, and overall financial health from FY2021 through FY2025.
 
-The objective is to assess the company's financial health, evaluate changes in operating efficiency, and identify potential strengths and weaknesses through horizontal financial statement analysis and financial ratio analysis.
+The analysis incorporates historical financial statement comparisons, horizontal analysis, financial ratio analysis, trend analysis, and the DuPont framework to evaluate the company's financial position and identify significant changes in performance.
 
-Company Background
+The objective is to assess Conagra's financial stability, profitability, operating efficiency, shareholder returns, and potential financial risks while translating historical financial data into meaningful business insights.
 
-Conagra Brands, Inc. is a leading packaged food company with a portfolio of well-known consumer food brands. The company operates within the consumer staples sector, providing an opportunity to evaluate financial performance in an established industry characterized by consumer demand, operating costs, commodity price fluctuations, and competitive pressures.
+## Company Background
 
-## Project Objectives
+Conagra Brands is a publicly traded consumer packaged food company headquartered in Chicago, Illinois. Its portfolio includes established food brands across grocery, snacks, refrigerated, frozen, foodservice, and international markets.
 
-Evaluate five years of historical financial performance.
+### FY2025 Financial Highlights:
 
-Identify year-over-year changes in revenue and operating expenses.
+Revenue: $11.6 billion
 
-Analyze profitability and operating margins.
+Total Assets: $20.9 billion
 
-Assess liquidity and the company's ability to meet short-term obligations.
+Basic Earnings Per Share: $2.41
 
-Examine debt levels and financial leverage.
+## Areas of Analysis
 
-Identify significant financial trends and potential areas of concern.
+### 1. Balance Sheet, Capital Structure & Liquidity
 
-Develop conclusions regarding the company's overall financial position.
+Evaluated five-year changes in the company's asset composition, liabilities, shareholders' equity, and financial leverage.
 
-## Financial Analysis
+Key metrics:
 
-### 1. Income Statement Analysis
+Asset composition and growth
 
-Evaluates changes in:
+Total liabilities and shareholders' equity
 
-Net sales
+Debt ratio
 
-Cost of goods sold
+Equity multiplier
 
-Gross profit
+Debt-to-equity ratio
 
-Selling, general, and administrative expenses
+Retained earnings and treasury stock
 
-Operating income
+Current ratio
 
-Interest expense
+Quick ratio
 
-Net income
+### 2. Income Statement & Profitability
 
-### 2. Balance Sheet Analysis
+Analyzed revenue trends, earnings performance, operating expenses, and profitability across the five-year period.
 
-Examines changes in:
+Key metrics:
 
-Cash and cash equivalents
+Revenue growth and CAGR
 
-Accounts receivable
+Net income trends
 
-Inventory
+Basic earnings per share (EPS)
 
-Total current assets
+Gross profit margin
 
-Total assets
+Operating profit margin
 
-Total liabilities
+Net profit margin
 
-Long-term debt
+Times interest earned ratio
 
-Shareholders' equity
+Revenue composition by business segment
 
-### 3. Cash Flow Analysis
+### 3. Operational Efficiency & DuPont Analysis
 
-Evaluates:
+Evaluated how effectively Conagra utilizes its assets and manages working capital while examining the factors influencing shareholder returns.
 
-Cash flow from operating activities
+Key metrics:
+
+Total asset turnover
+
+Inventory turnover
+
+Inventory turnover in days
+
+Accounts receivable turnover
+
+Accounts receivable collection period
+
+Return on assets (ROA)
+
+Return on equity (ROE)
+
+DuPont profitability analysis
+
+### 4. Cash Flow & Quality of Earnings
+
+Examined the relationship between reported earnings and operating cash flow to evaluate the quality and sustainability of earnings.
+
+Key metrics:
+
+Net cash from operating activities (NCOA)
+
+Net income compared with operating cash flow
+
+Quality of income ratio
+
+Cash distributions to shareholders
+
+Dividend payments
+
+Share repurchases
 
 Capital expenditures
 
-Cash flow from investing activities
+Free cash flow considerations
 
-Cash flow from financing activities
+### 5. Investor & Shareholder Analysis
 
-Free cash flow generation
+Assessed Conagra's historical shareholder returns, dividend policy, and market valuation.
 
-### 4. Horizontal Analysis
+Key metrics:
 
-Measures the percentage and dollar changes in financial statement accounts over the five-year period to identify historical growth patterns and significant fluctuations.
+Dividend payout ratio
 
-### 5. Financial Ratio Analysis
+Dividend per share (DPS)
 
-The project incorporates financial ratios across several categories:
+Dividend growth rate
 
-Category
+Dividend yield
 
-Financial Ratios
+Price-to-earnings (P/E) ratio
 
-Profitability
+Historical share price performance
 
-Gross Profit Margin, Operating Margin, Net Profit Margin, Return on Assets, Return on Equity
+Shareholder distributions as a percentage of operating cash flow
 
-Liquidity
+### 6. Financial Distress Assessment
 
-Current Ratio, Quick Ratio
+Applied the Altman Z-Score model to evaluate Conagra's potential financial distress risk using FY2025 financial information.
 
-Leverage
+The analysis incorporated:
 
-Debt-to-Equity Ratio, Debt Ratio
+Working capital relative to total assets
 
-Efficiency
+Retained earnings relative to total assets
 
-Asset Turnover, Inventory Turnover
+EBIT relative to total assets
 
-Cash Flow
+Market capitalization relative to total liabilities
 
-Operating Cash Flow Ratio, Free Cash Flow
+Sales relative to total assets
 
-### Tools & Technologies
+## Key Findings & Financial Insights
+
+The five-year analysis identified several important financial trends:
+
+### Revenue Growth
+
+0.9% five-year CAGR
+
+### Total Asset Growth
+
+-1.5% five-year CAGR
+
+### Net Income Growth
+
+-3.0% five-year CAGR
+
+### Debt Ratio
+
+Declined from 61.1% to 57.3%
+
+### Current Ratio
+
+0.71 in FY2025
+
+### Quick Ratio
+
+0.19 in FY2025
+
+### Operating Margin
+
+Improved to 11.8% in FY2025
+
+### Return on Assets
+
+Recovered to 5.5% in FY2025
+
+### Return on Equity
+
+Recovered to 12.9% in FY2025
+
+### Quality of Income
+
+1.47 in FY2025
+
+### Altman Z-Score
+
+1.69 – Distress Zone
+
+## Overall Financial Assessment
+
+Conagra demonstrated improvements in financial leverage and operating performance during FY2025, following a challenging FY2024.
+
+However, several financial risks remain:
+
+Liquidity remains constrained, with current and quick ratios below 1.0.
+
+Revenue growth has remained relatively modest.
+
+Profitability has experienced significant volatility.
+
+The Altman Z-Score indicates potential financial distress risk.
+
+Share price performance has weakened over the five-year period.
+
+Despite these challenges, operating cash flow continues to exceed net income, and the company has maintained shareholder distributions through dividends.
+
+### Tools & Methodologies
+
 Microsoft PowerPoint
 
 Microsoft Excel
 
-Financial Statement Analysis
-
-Horizontal Analysis
-
-Financial Ratio Analysis
+Financial Statement Modeling
 
 Data Visualization
 
-## Key Questions
+Analytical Methods:
 
-Has Conagra experienced consistent revenue growth or contraction over the five-year period?
+Horizontal Financial Statement Analysis
 
-How have operating expenses affected profitability?
+Year-over-Year Growth Analysis
 
-Has the company's operating margin improved or deteriorated?
+Compound Annual Growth Rate (CAGR)
 
-Is the company maintaining sufficient liquidity?
+Financial Ratio Analysis
 
-How has its debt position changed?
+Trend Analysis
 
-Is the company generating sufficient operating cash flow to support its financial obligations and investments?
+DuPont Analysis
 
-What do the financial trends suggest about the company's overall financial health?
+Altman Z-Score Model
 
-## Expected Deliverables
+Comparative Financial Analysis
 
-Five-year horizontal financial statement analysis.
+### Project Takeaways
 
-Financial ratio calculations and comparisons.
+This project demonstrates the application of corporate finance and quantitative analysis to evaluate a publicly traded company's financial performance.
 
-Identification of significant financial trends.
+Beyond calculating financial ratios, the analysis focuses on interpreting financial trends, identifying potential risks, evaluating operating performance, and understanding how changes in profitability, leverage, and liquidity influence a company's overall financial position.
 
-Financial performance assessment.
+The project reflects the intersection of financial analysis, business intelligence, and data-driven decision-making.
 
-Overall evaluation of the company's financial position.
+Project Deliverable
 
-## Project Purpose
+The complete 32-slide financial analysis presentation includes supporting financial calculations, historical comparisons, visualizations, financial ratios, and conclusions.
 
-This project demonstrates the application of corporate financial analysis to evaluate a publicly traded company's historical performance. It combines traditional financial statement analysis with quantitative methods to support data-driven assessments of profitability, liquidity, operational efficiency, and financial risk.
+### Author: David C. Rollins
